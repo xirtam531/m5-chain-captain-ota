@@ -1,0 +1,34 @@
+{
+  "schema": "m5-ota/v1",
+  "version": "1.0.0",
+  "size": 3867840,
+  "sha256": "6ce4a1439d5ccf0a348fc7ed71b31771ab948f3f0f26fa9258ec490ad22780f7",
+  "notes": "Meta MUSE (muse-gadget 1.0.0+g1e804162.dirty, ESP-IDF v6.0.3)",
+  "firmwares": [
+    {
+      "id": "muse-gadget",
+      "name": "Meta MUSE (muse-gadget)",
+      "version": "1.0.0",
+      "offset": "0x20000",
+      "size": 3867840,
+      "sha256": "6ce4a1439d5ccf0a348fc7ed71b31771ab948f3f0f26fa9258ec490ad22780f7",
+      "url": "https://github.com/xirtam531/m5-chain-captain-ota/releases/download/v1.0.0/muse-gadget.bin",
+      "notes": "原廠備份抽出之純淨 ota_0 映像（1.0.0+g1e804162.dirty，編譯日期 2026-12-28，不含個人 NVS）",
+      "summary": "M5Stack Chain Captain 專用 Meta MUSE 語音／互動裝置韌體（連線至 hatch.metaaivm.com）。",
+      "features": [
+        "ESP32-S3 (16 MB Flash / 8 MB PSRAM) · ESP-IDF v6.0.3 原生編譯",
+        "雙 OTA 分割區架構（分割區表位於 0x10000，ota_0 位於 0x20000、ota_1 位於 0x420000）",
+        "純淨 ota_0 韌體檔（不含 Wi-Fi 密碼、NVS、prod_data 與本機 /files 資料）"
+      ],
+      "controls": [
+        "燒錄位址會自動對準 ota_0（0x20000），保留裝置原本的 Wi-Fi 設定、配對與 prod_data",
+        "若裝置原本已刷成其他分割區表，請改用右側「本機 .bin 直接燒錄」選 0x00000 還原 16 MB 完整備份"
+      ],
+      "guide": [
+        "1. 使用 USB-C 連接 M5 Chain-CAPTAIN，點選「⚡ 連接 USB 並燒錄所選韌體」。",
+        "2. 在瀏覽器彈窗選擇 USB JTAG/serial debug unit 完成寫入。",
+        "3. 燒錄完成後按一下 Reset 或重新插拔 USB 即可啟動 Meta MUSE，透過 Muse App 連線使用。"
+      ]
+    }
+  ]
+}
