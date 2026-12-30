@@ -59,7 +59,7 @@
       "version": "1.0.0",
       "offset": "0x0",
       "size": 680464,
-      "sha256": "372ff267b07c7d54baacd0e7a2742806b26af51f3ea9c681b319df852f7e0e00",
+      "sha256": "721b103eb25ff0f3cc7bdb98d58beba4ee040152c5b3088c77a84fdb469feb2f",
       "url": "https://github.com/xirtam531/m5-chain-captain-ota/releases/download/v1.0.0/chaingotchi-v1.0.0_0x0.bin",
       "notes": "完整 0x0 合併映像（含 Bootloader + 16MB 標準分割區表 + ChainGotchi v1.0.0，可與官方韌體及 Meta MUSE 自由互切）",
       "summary": "專為 M5Stack Chain Captain 原生打造的 240×240 彩色像素電子雞，支援 5 階段進化、3 種成年分支、IMU 搖晃互動、RTC 離線計時與 NVS 自動存檔。",
