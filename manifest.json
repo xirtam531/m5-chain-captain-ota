@@ -52,6 +52,33 @@
         "2. 在瀏覽器彈窗選擇 USB JTAG/serial debug unit 完成寫入。",
         "3. 燒錄完成後按一下 Reset 或重新插拔 USB 即可啟動 Meta MUSE，透過 Muse App 連線使用。"
       ]
+    },
+    {
+      "id": "chaingotchi",
+      "name": "ChainGotchi 彩色電子雞",
+      "version": "1.0.0",
+      "offset": "0x0",
+      "size": 680464,
+      "sha256": "372ff267b07c7d54baacd0e7a2742806b26af51f3ea9c681b319df852f7e0e00",
+      "url": "https://github.com/xirtam531/m5-chain-captain-ota/releases/download/v1.0.0/chaingotchi-v1.0.0_0x0.bin",
+      "notes": "完整 0x0 合併映像（含 Bootloader + 16MB 標準分割區表 + ChainGotchi v1.0.0，可與官方韌體及 Meta MUSE 自由互切）",
+      "summary": "專為 M5Stack Chain Captain 原生打造的 240×240 彩色像素電子雞，支援 5 階段進化、3 種成年分支、IMU 搖晃互動、RTC 離線計時與 NVS 自動存檔。",
+      "features": [
+        "240×240 雙緩衝彩色像素畫面（蛋 → 幼年 → 成長 → 少年 → 3 種成年分支／天使）",
+        "完整餵食、關燈睡覺、猜方向小遊戲、打針治療、沖水清潔、管教與倍速（1x/10x/60x）模式",
+        "整合 ES8311 + 1W 喇叭 Chiptune 音效、BMI270 搖晃互動、RX8130CE RTC 離線時間補跑與 NVS 自動存檔"
+      ],
+      "controls": [
+        "PREV (BtnB)：往前／往左切換選項（小遊戲猜左）",
+        "NEXT (BtnC)：往後／往右切換選項（小遊戲猜右）",
+        "OK (BtnA)：短按確認／進入，長按 0.5 秒取消返回；電源鍵可快速熄屏休眠／喚醒",
+        "寫入位址為 0x0（含 Bootloader 與分割區表，可一鍵與其他韌體互切）"
+      ],
+      "guide": [
+        "1. 以 USB-C 連接 M5 Chain-CAPTAIN，點選「⚡ 連接 USB 並燒錄所選韌體」。",
+        "2. 確認覆寫 0x00000 並選擇 USB JTAG/serial debug unit 完成寫入。",
+        "3. 燒錄完成後按一下 Reset 或重新插拔 USB 即可開始孵蛋（新蛋 20 秒孵化，進 SET 可切換靜音與 1x/10x/60x 倍速）。"
+      ]
     }
   ]
 }
